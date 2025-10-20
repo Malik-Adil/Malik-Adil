@@ -1,16 +1,13 @@
-## Hi there 👋
+# 👋 Hi, I'm Malik Adil
 
-<!--
-**Malik-Adil/Malik-Adil** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+💻 I'm a Full-Stack Developer specializing in **MERN**, **NestJS**, and **Microservices**.  
+🚀 Passionate about building scalable web apps and modern SaaS solutions.
 
-Here are some ideas to get you started:
+### 🧰 Tech Stack
+- **Frontend:** React.js, Next.js, TypeScript, TailwindCSS  
+- **Backend:** Node.js, NestJS, Express, MongoDB, MySQL  
+- **DevOps:** AWS, Docker, Nginx, CI/CD  
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🌍 Connect with me:
+- 💼 [LinkedIn](https://linkedin.com/in/malikadil582)
+- ✉️ [Email](mailto:malikadil582@gmail.com)
