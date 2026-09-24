@@ -11,3 +11,4 @@
 ### 🌍 Connect with me:
 - 💼 [LinkedIn](https://linkedin.com/in/malikadil582)
 - ✉️ [Email](mailto:malikadil582@gmail.com)
+- 🌍 [Website](https://madilmalik.com)
